@@ -9,7 +9,8 @@ SKŁADNIKI (4 PORCJE)
 * Czerwona papryka - 1 sztuka
 * Kukurydza z puszki - 200g 
 * Bulion wołowy - 100 ml
-* Opcjonalnie: Boczek - 100 g, Suszone pomidory - 5 sztuk
+* Boczek - 100 g Opcjonalnie
+* Suszone pomidory - 5 sztuk Opcjonalnie
 
 Przygotowanie składników:
 1. Pokroić w drobną kostkę paprykę.
