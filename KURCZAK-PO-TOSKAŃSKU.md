@@ -1,0 +1,37 @@
+KURCZAK PO TOSKAŃSKU
+https://www.kwestiasmaku.com/przepis/kurczak-po-toskansku
+
+! Najlepiej zacząć dzień wcześniej
+
+SKŁADNIKI 4 PORCJE
+
+Filety z kurczaka: 650 g
+Czosnek: 2 ząbki
+Suszone oregano: 1 łyżeczka
+Bulion drobiowy: 200 ml
+Śmietanka 18% do zup i sosów: 400 ml
+Suszone pomidory (około 10 kawałków)
+Szpinak: 125 g
+Sól
+Pieprz
+Oliwa
+Mąka pszenna
+Tarty parmezan lub grana padano
+
+Węglowodany ryż/penne/gnocchi
+
+Przygotowanie
+
+Filety umyć, osuszyć, oczyścić z błonek i kostek. Przekroić wzdłuż na 2 cieńsze filety, odciąć polędwiczki.
+Całe mięso doprawić solą, pieprzem, oregano, natrzeć startym czosnkiem i wysmarować łyżką oliwy. Na tym etapie kurczaka można odstawić do zamarynowania (jeśli mamy czas).
+
+Pokroić suszone pomidory.
+Przygotować bulion. 
+
+Przepis:
+
+Mięso obtoczyć w mące, następnie kłaść na rozgrzaną dużą patelnię z 2 łyżkami oliwy i smażyć po ok. 3,5 minuty z każdej strony, aż kurczak ładnie się zrumieni. W razie potrzeby obsmażać na raty.
+Zacząć gotować ryż/makaron. (Zostawić wodę z makaronu do zagęszczenia sosu)
+Zdjąć kurczaka z patelni i odłożyć na talerz. Na tę samą patelnię wlać bulion i zagotować. Włożyć mięso i obłożyć pokrojonymi suszonymi pomidorami wyjętymi z zalewy. Gotować przez ok. 1 minutę, przewrócić na drugą stronę i powtórzyć gotowanie.
+Wlać śmietankę i zagotować. Posypać szpinakiem i wcisnąć go w sos aby listki zwiędły. Po ok. 1 - 2 minutach gotowania, gdy sos będzie już gęsty, odstawić danie z patelni.
+Podawać z wybranym dodatkiem posypując tartym serem.
