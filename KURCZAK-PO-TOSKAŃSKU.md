@@ -5,8 +5,8 @@ https://www.kwestiasmaku.com/przepis/kurczak-po-toskansku
 
 SKŁADNIKI 4 PORCJE
 
-1. Filety z kurczaka: 650 g
-1. Czosnek: 2 ząbki
+1.Filety z kurczaka: 650 g
+1.Czosnek: 2 ząbki
 1. Suszone oregano: 1 łyżeczka
 1. Bulion drobiowy: 200 ml
 1. Śmietanka 18% do zup i sosów: 400 ml
