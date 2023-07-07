@@ -13,20 +13,19 @@ SKŁADNIKI 4 PORCJE
  1. Suszone pomidory (około 10 kawałków)
  1. Szpinak: 125 g
  1. Sól
-1.Pieprz
-1.Oliwa
-1.Mąka pszenna
-1.Tarty parmezan lub grana padano
+ 1. Pieprz
+ 1. Oliwa
+ 1. Mąka pszenna
+ 1. Tarty parmezan lub grana padano
 
-Węglowodany ryż/penne/gnocchi
+ 1. Węglowodany ryż/penne/gnocchi
 
 Przygotowanie
 
-Filety umyć, osuszyć, oczyścić z błonek i kostek. Przekroić wzdłuż na 2 cieńsze filety, odciąć polędwiczki.
-Całe mięso doprawić solą, pieprzem, oregano, natrzeć startym czosnkiem i wysmarować łyżką oliwy. Na tym etapie kurczaka można odstawić do zamarynowania (jeśli mamy czas).
-
-Pokroić suszone pomidory.
-Przygotować bulion. 
+ 1. Filety umyć, osuszyć, oczyścić z błonek i kostek. Przekroić wzdłuż na 2 cieńsze filety, odciąć polędwiczki.
+ 1. Całe mięso doprawić solą, pieprzem, oregano, natrzeć startym czosnkiem i wysmarować łyżką oliwy. Na tym etapie kurczaka można odstawić do zamarynowania (jeśli mamy czas).
+ 1. Pokroić suszone pomidory.
+ 1. Przygotować bulion. 
 
 Przepis:
 
